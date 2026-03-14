@@ -1,0 +1,71 @@
+@import url('//use.fontawesome.com/releases/v4.7.0/css/font-awesome-css.min.css');
+
+@font-face {
+  font-family: 'FontAwesome';
+  src: url('//use.fontawesome.com/releases/v4.7.0/fonts/fontawesome-webfont.eot');
+  src: url('//use.fontawesome.com/releases/v4.7.0/fonts/fontawesome-webfont.eot?#iefix') format('embedded-opentype'),
+       url('//use.fontawesome.com/releases/v4.7.0/fonts/fontawesome-webfont.woff2') format('woff2'),
+       url('//use.fontawesome.com/releases/v4.7.0/fonts/fontawesome-webfont.woff') format('woff'),
+       url('//use.fontawesome.com/releases/v4.7.0/fonts/fontawesome-webfont.ttf') format('truetype'),
+       url('//use.fontawesome.com/releases/v4.7.0/fonts/fontawesome-webfont.svg#fontawesomeregular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+    font-family: font;
+    src: url(./9031250013752d4b-s.p.woff2) format("woff2");
+    font-display: swap;
+    font-weight: 400
+}
+
+@font-face {
+    font-family: font;
+    src: url(./fba9d678ff638e59-s.p.woff2) format("woff2");
+    font-display: swap;
+    font-weight: 500
+}
+
+@font-face {
+    font-family: font;
+    src: url(./eb9adf802b0a60eb-s.p.woff2) format("woff2");
+    font-display: swap;
+    font-weight: 600
+}
+
+@font-face {
+    font-family: font;
+    src: url(./81b352a4d7a000ae-s.p.woff2) format("woff2");
+    font-display: swap;
+    font-weight: 700
+}
+
+@font-face {
+    font-family: font Fallback;
+    src: local("Arial");
+    ascent-override:93.76%;descent-override:23.75%;line-gap-override:0.00%;size-adjust:101.55%
+}
+
+@font-face {
+    font-family: Pretendard;
+    font-weight: 400;
+    src: url(./DOS411FT.woff2) format("woff")
+}
+
+@font-face {
+    font-family: Pretendard;
+    font-weight: 500;
+    src: url(./CT-0g5pO.woff2) format("woff")
+}
+
+@font-face {
+    font-family: Pretendard;
+    font-weight: 600;
+    src: url(./3o6CU4cE.woff2) format("woff")
+}
+
+@font-face {
+    font-family: Pretendard;
+    font-weight: 700;
+    src: url(./9HN5A4IX.woff2) format("woff")
+}

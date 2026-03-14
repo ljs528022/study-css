@@ -1,0 +1,235 @@
+*, *:before, *:after {
+    box-sizing: border-box;
+}
+
+* {
+    word-break: break-word;
+}
+
+html, body {
+    height: 100%;
+}
+
+ol, ul, dl {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+ul li {
+    list-style: none;
+}
+
+ul {
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin-top: 0;
+    margin-bottom: .5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    line-height: 3rem;
+    font-weight: 400;
+    letter-spacing: -.0375rem;
+}
+
+a {
+    color: #293341;
+    text-decoration: none;
+    background-color: transparent;
+}
+
+body {
+    margin: 0;
+    font-family: Pretendard, Malgun Gothic, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", Segoe UI Symbol, "Noto Color Emoji";
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #293341;
+    text-align: left;
+    background-color: #fff;
+}
+
+#app #app-header, #app #app-body {
+    opacity: 1;
+    transition: opacity .3s ease-in;
+}
+
+#app-header.hide-border-bottom {
+    border-bottom: none;
+}
+
+#app {
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    opacity: 1;
+    min-height: 100%;
+}
+
+#app-header {
+    height: 4.5rem;
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+}
+
+.global-header {
+    z-index: 1020;
+    display: block;
+}
+
+.global-navigation-bar {
+    height: 4.5rem;
+    padding: 0;
+    border-bottom: none;
+
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.header-navigation {
+    display: block !important;
+
+}
+
+.desktop-header, .left-section, .right-section {
+    display: flex;
+    align-items: center;
+}
+
+.desktop-header .right-section {
+    justify-content: flex-end;
+}
+
+.desktop-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 60.625rem;
+    height: 100%;
+}
+
+.left-section-logo {
+    margin-right: 1.875rem;
+}
+
+.nav-list {
+    display: flex;
+    margin: 0;
+}
+
+.desktop-header .left-section-item {
+    margin-left: 1.125rem;
+    font-weight: 500;
+}
+
+.desktop-header .left-section-item:first-child {
+    margin-left: 0;
+}
+
+.desktop-header .nav-item {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.left-section-item-span {
+    color: #1c242f;
+    font-size: 1rem !important;
+    line-height: 1.5rem !important;
+    font-weight: 500 !important;
+
+    padding: 0;
+    margin: 0;
+    letter-spacing: normal !important;
+    word-break: break-word;
+    text-decoration: none;
+}
+
+.right-section-item-span {
+    color: #1c242f;
+    font-size: .875rem !important;
+    line-height: 1.375rem !important;
+    font-weight: 500 !important;
+
+    padding: 0;
+    margin: 0;
+    letter-spacing: normal !important;
+    word-break: break-word;
+    text-decoration: none;
+}
+
+.signUp-btn {
+    width: 5rem;
+    padding: .40625rem 0;
+    font-size: .875rem;
+    font-weight: 400;
+    border-radius: 6px;
+
+    margin-left: 1rem;
+
+    cursor: pointer;
+
+    color: #fff;
+    background-color: #693bf2;
+    border-color: #693bf2;
+
+    text-align: center;
+    vertical-align: center;
+    line-height: 1.5;
+    transition: color .15s ease-in-out, 
+    background-color .15s ease-in-out, 
+    border-color .15s ease-in-out, 
+    box-shadow .15s ease-in-out;
+}
+
+.signUp-btn > a {
+    display: block;
+    line-height: inherit;
+    color: inherit;
+}
+
+.signUp-btn:hover {
+    color: #fff;
+    background-color: #4e17f0;
+    border-color: #4710ea;
+}
+
+.hero-text {
+    display: flex;
+    justify-content: center;
+    padding: 0 0 .5rem;
+    margin: 4rem 0 0;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #293341;
+}
+
+.search-bar-wrapper {
+    min-height: 3rem;
+}
+
+.search-bar-container {
+    display: flex;
+    gap: .75rem;
+    justify-content: center;
+    max-width: 60.625rem;
+    margin: 1.5rem auto 0;
+}
+
+.search-bar-form {
+    width: 100%;
+    height: 100%;
+}
+
